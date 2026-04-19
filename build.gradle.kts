@@ -12,6 +12,7 @@ repositories {
 dependencies {
     testImplementation(kotlin("test"))
     implementation("com.joptimizer:joptimizer:5.0.0")
+//    implementation("org.apache.commons:commons-math3:3.6.1")
 }
 
 kotlin {
