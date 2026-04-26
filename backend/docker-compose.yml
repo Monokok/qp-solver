@@ -1,0 +1,18 @@
+version: '1'
+
+services:
+    backserver: 
+        build: .
+        container_name: server1
+        ports:
+            - "8000:7777"
+        environment:
+            PORT: 7777
+    frontend:
+      build: ../frontend
+      container_name: frontend
+      ports:
+        - "5173:80"   # локально 5173 → внутри контейнера порт 80
+      depends_on:
+        - backserver
+            

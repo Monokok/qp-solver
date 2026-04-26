@@ -1,0 +1,410 @@
+.app-shell {
+  min-height: 100vh;
+  background: #f6f7fb;
+  color: #172033;
+}
+
+.topbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
+  gap: 24px;
+  align-items: end;
+  padding: 28px 32px 20px;
+  border-bottom: 1px solid #d9deea;
+  background: #ffffff;
+}
+
+.topbar h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.topbar p {
+  margin: 0;
+  color: #5c6578;
+}
+
+.server-control {
+  display: grid;
+  gap: 6px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 14px 32px;
+  border-bottom: 1px solid #d9deea;
+  background: #fbfcff;
+}
+
+.preset-group {
+  display: inline-flex;
+  gap: 4px;
+  padding: 3px;
+  border: 1px solid #cfd6e4;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.preset-group button {
+  border-color: transparent;
+}
+
+.preset-group button.active {
+  background: #1f5eff;
+  border-color: #1f5eff;
+  color: #ffffff;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 430px);
+  gap: 18px;
+  padding: 18px 32px 32px;
+}
+
+.editor-column,
+.result-column {
+  display: grid;
+  align-content: start;
+  gap: 16px;
+}
+
+.panel,
+.run-panel,
+.result-panel {
+  border: 1px solid #d9deea;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  padding: 0 16px;
+  border-bottom: 1px solid #e7eaf2;
+}
+
+.panel-heading h2,
+.run-panel h2 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.panel-heading span {
+  color: #667085;
+  font-size: 13px;
+}
+
+.flow-list,
+.relation-list,
+.node-grid {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+}
+
+.flow-row,
+.relation-row {
+  border: 1px solid #e0e5ef;
+  border-radius: 8px;
+  background: #fbfcff;
+}
+
+.row-head {
+  display: grid;
+  grid-template-columns: minmax(90px, 120px) minmax(160px, 1fr) auto 36px;
+  gap: 10px;
+  align-items: end;
+  padding: 12px;
+  border-bottom: 1px solid #e6ebf3;
+}
+
+.flow-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(110px, 1fr));
+  gap: 10px;
+  padding: 12px;
+}
+
+.node-row {
+  display: grid;
+  grid-template-columns: minmax(120px, 1fr) minmax(160px, 1fr) 36px;
+  gap: 10px;
+  align-items: end;
+}
+
+.terms {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+}
+
+.term-row {
+  display: grid;
+  grid-template-columns: 100px minmax(120px, 1fr) 36px;
+  gap: 10px;
+  align-items: end;
+}
+
+label {
+  display: grid;
+  gap: 5px;
+  color: #4d586c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  border: 1px solid #cfd6e4;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #172033;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.25;
+  padding: 8px 9px;
+}
+
+input:disabled {
+  background: #eef1f6;
+  color: #8b93a3;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #7aa7ff;
+  outline-offset: 1px;
+}
+
+.switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 37px;
+  padding: 0 10px;
+  border: 1px solid #cfd6e4;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1f2a44;
+  white-space: nowrap;
+}
+
+.switch input {
+  width: 16px;
+  height: 16px;
+}
+
+button {
+  border: 1px solid #c7d0df;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1f2a44;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1;
+  min-height: 36px;
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: #7aa7ff;
+  background: #f4f8ff;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.icon-button {
+  width: 36px;
+  padding: 0;
+  font-size: 20px;
+}
+
+.danger {
+  color: #b42318;
+}
+
+.secondary-action {
+  justify-self: start;
+}
+
+.primary-action {
+  min-width: 132px;
+  background: #1f5eff;
+  border-color: #1f5eff;
+  color: #ffffff;
+}
+
+.primary-action:hover {
+  background: #174bd1;
+  border-color: #174bd1;
+}
+
+.run-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  padding: 16px;
+}
+
+.run-panel p {
+  margin: 6px 0 0;
+  color: #667085;
+  font-size: 13px;
+}
+
+.notice {
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+}
+
+.notice.error {
+  border: 1px solid #f5b5ad;
+  background: #fff1ef;
+  color: #9f1c12;
+}
+
+.result-panel {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+}
+
+.result-panel.ok {
+  border-color: #8ec5a4;
+}
+
+.result-panel.bad {
+  border-color: #e8a29a;
+}
+
+.result-status {
+  display: grid;
+  gap: 4px;
+}
+
+.result-status strong {
+  font-size: 18px;
+}
+
+.result-status span {
+  color: #5c6578;
+  font-size: 13px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th,
+td {
+  border-bottom: 1px solid #e7eaf2;
+  padding: 8px 6px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+th:first-child,
+td:first-child {
+  text-align: left;
+}
+
+th {
+  color: #667085;
+  font-weight: 700;
+}
+
+.compact-results {
+  display: grid;
+  gap: 6px;
+}
+
+.compact-results div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #f3f6fb;
+  font-size: 13px;
+}
+
+.json-preview {
+  max-height: 420px;
+  overflow: auto;
+  margin: 0;
+  padding: 14px;
+  background: #111827;
+  color: #dbeafe;
+  font: 12px/1.55 ui-monospace, SFMono-Regular, Consolas, monospace;
+  text-align: left;
+}
+
+.empty-state {
+  margin: 12px;
+  padding: 18px;
+  border: 1px dashed #cfd6e4;
+  border-radius: 8px;
+  color: #667085;
+  text-align: center;
+}
+
+@media (max-width: 1180px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .result-column {
+    grid-row: 1;
+  }
+}
+
+@media (max-width: 860px) {
+  .topbar {
+    grid-template-columns: 1fr;
+    padding: 22px 16px 16px;
+  }
+
+  .toolbar,
+  .workspace {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .row-head,
+  .flow-grid,
+  .node-row,
+  .term-row,
+  .run-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .icon-button {
+    width: 100%;
+  }
+}

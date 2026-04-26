@@ -1,0 +1,14 @@
+package ru.qpsolver
+
+import io.ktor.server.application.*
+
+fun main(args: Array<String>) {
+    io.ktor.server.netty.EngineMain.main(args)
+}
+
+fun Application.module() {
+    configureLogging()
+    configureSerialization()
+    configureHTTP()
+    configureRouting()
+}

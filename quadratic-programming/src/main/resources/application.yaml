@@ -1,0 +1,7 @@
+ktor:
+  deployment:
+    port: 8080
+  application:
+    modules:
+      - com.qp.HttpKt.configureHttp
+      - com.qp.RoutingKt.configureRouting

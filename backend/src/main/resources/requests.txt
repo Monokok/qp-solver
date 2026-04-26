@@ -1,0 +1,262 @@
+test1Original:
+{
+  "flows": [
+    {
+      "id": "x1",
+      "name": "Поток 1",
+      "from": "source",
+      "to": "node1",
+      "measuredValue": 10.005,
+      "tolerance": 0.2
+    },
+    {
+      "id": "x2",
+      "name": "Поток 2",
+      "from": "node1",
+      "to": "sink",
+      "measuredValue": 3.033,
+      "tolerance": 0.121
+    },
+    {
+      "id": "x3",
+      "name": "Поток 3",
+      "from": "node1",
+      "to": "node2",
+      "measuredValue": 6.831,
+      "tolerance": 0.683
+    },
+    {
+      "id": "x4",
+      "name": "Поток 4",
+      "from": "node2",
+      "to": "sink",
+      "measuredValue": 1.985,
+      "tolerance": 0.04
+    },
+    {
+      "id": "x5",
+      "name": "Поток 5",
+      "from": "node2",
+      "to": "node3",
+      "measuredValue": 5.093,
+      "tolerance": 0.102
+    },
+    {
+      "id": "x6",
+      "name": "Поток 6",
+      "from": "node3",
+      "to": "sink",
+      "measuredValue": 4.057,
+      "tolerance": 0.081
+    },
+    {
+      "id": "x7",
+      "name": "Поток 7",
+      "from": "node3",
+      "to": "sink",
+      "measuredValue": 0.991,
+      "tolerance": 0.02
+    }
+  ],
+  "balanceNodes": [
+    {
+      "id": "node1",
+      "expectedBalance": 0.0
+    },
+    {
+      "id": "node2",
+      "expectedBalance": 0.0
+    },
+    {
+      "id": "node3",
+      "expectedBalance": 0.0
+    }
+  ]
+}
+
+test2V1:
+{
+  "flows": [
+    {
+      "id": "x1",
+      "name": "Поток 1",
+      "from": "source",
+      "to": "node1",
+      "measuredValue": 10.005,
+      "tolerance": 0.2
+    },
+    {
+      "id": "x2",
+      "name": "Поток 2",
+      "from": "node1",
+      "to": "sink",
+      "measuredValue": 3.033,
+      "tolerance": 0.121
+    },
+    {
+      "id": "x3",
+      "name": "Поток 3",
+      "from": "node1",
+      "to": "node2",
+      "measuredValue": 6.831,
+      "tolerance": 0.683
+    },
+    {
+      "id": "x4",
+      "name": "Поток 4",
+      "from": "node2",
+      "to": "sink",
+      "measuredValue": 1.985,
+      "tolerance": 0.04
+    },
+    {
+      "id": "x5",
+      "name": "Поток 5",
+      "from": "node2",
+      "to": "node3",
+      "measuredValue": 5.093,
+      "tolerance": 0.102
+    },
+    {
+      "id": "x6",
+      "name": "Поток 6",
+      "from": "node3",
+      "to": "sink",
+      "measuredValue": 4.057,
+      "tolerance": 0.081
+    },
+    {
+      "id": "x7",
+      "name": "Поток 7",
+      "from": "node3",
+      "to": "sink",
+      "measuredValue": 0.991,
+      "tolerance": 0.02
+    },
+    {
+      "id": "x8",
+      "name": "Поток 8",
+      "from": "node1",
+      "to": "sink",
+      "measuredValue": 6.666,
+      "tolerance": 0.667
+    }
+  ],
+  "balanceNodes": [
+    {
+      "id": "node1",
+      "expectedBalance": 0.0
+    },
+    {
+      "id": "node2",
+      "expectedBalance": 0.0
+    },
+    {
+      "id": "node3",
+      "expectedBalance": 0.0
+    }
+  ]
+}
+
+
+test3V1Modified:
+{
+  "flows": [
+    {
+      "id": "x1",
+      "name": "Поток 1",
+      "from": "source",
+      "to": "node1",
+      "measuredValue": 10.005,
+      "tolerance": 0.2
+    },
+    {
+      "id": "x2",
+      "name": "Поток 2",
+      "from": "node1",
+      "to": "sink",
+      "measuredValue": 3.033,
+      "tolerance": 0.121
+    },
+    {
+      "id": "x3",
+      "name": "Поток 3",
+      "from": "node1",
+      "to": "node2",
+      "measuredValue": 6.831,
+      "tolerance": 0.683
+    },
+    {
+      "id": "x4",
+      "name": "Поток 4",
+      "from": "node2",
+      "to": "sink",
+      "measuredValue": 1.985,
+      "tolerance": 0.04
+    },
+    {
+      "id": "x5",
+      "name": "Поток 5",
+      "from": "node2",
+      "to": "node3",
+      "measuredValue": 5.093,
+      "tolerance": 0.102
+    },
+    {
+      "id": "x6",
+      "name": "Поток 6",
+      "from": "node3",
+      "to": "sink",
+      "measuredValue": 4.057,
+      "tolerance": 0.081
+    },
+    {
+      "id": "x7",
+      "name": "Поток 7",
+      "from": "node3",
+      "to": "sink",
+      "measuredValue": 0.991,
+      "tolerance": 0.02
+    },
+    {
+      "id": "x8",
+      "name": "Поток 8",
+      "from": "node1",
+      "to": "sink",
+      "measuredValue": 6.666,
+      "tolerance": 0.667
+    }
+  ],
+  "balanceNodes": [
+    {
+      "id": "node1",
+      "expectedBalance": 0.0
+    },
+    {
+      "id": "node2",
+      "expectedBalance": 0.0
+    },
+    {
+      "id": "node3",
+      "expectedBalance": 0.0
+    }
+  ],
+  "constraints": [
+    {
+      "id": "x1-equals-10-x2",
+      "description": "Поток x1 должен быть в 10 раз больше потока x2",
+      "terms": [
+        {
+          "flowId": "x1",
+          "coefficient": 1.0
+        },
+        {
+          "flowId": "x2",
+          "coefficient": -10.0
+        }
+      ],
+      "equals": 0.0
+    }
+  ]
+}
+

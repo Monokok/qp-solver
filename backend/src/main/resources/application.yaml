@@ -1,0 +1,7 @@
+ktor:
+    application:
+        modules:
+            - ru.qpsolver.ApplicationKt.module
+    deployment:
+        port: ${PORT:7777}
+        host: 0.0.0.0
